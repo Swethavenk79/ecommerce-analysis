@@ -1,0 +1,120 @@
+================================================================================
+SLIDE 1: TITLE
+================================================================================
+
+E-COMMERCE REVENUE & PRODUCT PERFORMANCE ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Business Question: Where is our money coming from, and what's killing growth?
+
+Presented to: Head of Revenue & Category Managers
+Analysis Period: January 2023 – December 2024
+Data Points: 2,500+ orders across 5 categories
+
+================================================================================
+SLIDE 2: DATASET & METHODOLOGY
+================================================================================
+
+DATASET OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• 2,500+ sales records spanning 24 months (Jan 2023 – Dec 2024)
+• 5 product categories: Electronics, Apparel, Home & Kitchen, Beauty, Sports
+• Realistic seasonality: Q4 festive spikes, February post-holiday dip
+• ~8% return rate with category variations (Apparel: 12%, Electronics: 5%)
+
+METHODOLOGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Pareto Analysis — Identify which products drive 80% of revenue
+2. Trend Analysis — Month-over-month growth detection with decline flags
+3. Category Deep Dive — H1 vs H2 2024 comparison to spot declining segments
+
+================================================================================
+SLIDE 3: KEY FINDINGS
+================================================================================
+
+TOP 3 FINDINGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. REVENUE CONCENTRATION RISK
+   → Top 3 products drive 40%+ of total revenue
+   → Just 3 SKUs out of 50+ account for nearly half of all sales
+
+2. CATEGORY DECLINE ALERT
+   → Beauty: Significant decline in H2 2024 vs H1 2024
+   → Sports: Significant decline in H2 2024 vs H1 2024
+   → These categories show clear downward momentum requiring intervention
+
+3. HIGH APPAREL RETURN RATE
+   → Apparel: 12% return rate (vs 8% overall average)
+   → 50% higher than baseline — eroding profitability in the category
+
+================================================================================
+SLIDE 4: REVENUE TREND ANALYSIS
+================================================================================
+
+MONTHLY REVENUE TREND (2023–2024)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[CHART: sales_trend.png]
+
+WHAT TO NOTICE:
+• Clear Q4 spikes each year (festive season effect)
+• February dips consistent across both years
+• 3-month rolling average smooths volatility
+• Some months show >5% MoM decline (flagged for review)
+
+KEY INSIGHT: Revenue follows predictable seasonal patterns, but category-level
+weakness in H2 2024 suggests deeper issues than seasonality alone.
+
+================================================================================
+SLIDE 5: RECOMMENDATIONS & IMPACT
+================================================================================
+
+TOP 3 RECOMMENDATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. DOUBLE DOWN ON STAR PRODUCTS
+   → Increase inventory depth & marketing for top 3 revenue drivers
+   → Negotiate supplier discounts for bulk orders
+   Expected Impact: +8-12% revenue increase
+
+2. RESCUE DECLINING CATEGORIES
+   → Targeted Q1 2025 promotions for Beauty and Sports
+   → Refresh assortment, bundle with growing categories
+   Expected Impact: +5-8% revenue recovery
+
+3. REDUCE APPAREL RETURN RATE
+   → Enhanced size guides, better product photography
+   → Implement fit predictor tools
+   Expected Impact: +3-5% margin improvement
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TOTAL ESTIMATED REVENUE IMPACT: +16-25%
+
+================================================================================
+SLIDE 6: NEXT STEPS
+================================================================================
+
+RECOMMENDED NEXT QUARTER ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. CUSTOMER SEGMENTATION (RFM Analysis)
+   → Segment customers by Recency, Frequency, Monetary value
+   → Identify high-value customers at risk of churning
+
+2. INVENTORY OPTIMIZATION
+   → Stock-out impact analysis for top revenue-driving SKUs
+   → Safety stock recommendations based on demand volatility
+
+3. A/B TEST: RETURN REDUCTION
+   → Test enhanced product pages vs. current version
+   → Measure return rate impact with statistical significance
+
+4. COMPETITIVE PRICING ANALYSIS
+   → Benchmark prices against competitors for declining categories
+   → Identify pricing pressure vs. assortment issues
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Questions?
+
+================================================================================
